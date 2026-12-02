@@ -1,6 +1,6 @@
 # Cách trang Cơ sở y tế tìm địa điểm gần người dùng
 
-Trang **Cơ sở y tế** nằm cạnh **Liên hệ** trên menu MedFA. Người dùng có thể tìm quanh vị trí thiết bị hoặc chọn một điểm trên bản đồ. Cấu hình mặc định dùng Leaflet và OpenStreetMap (OSM). Hai nút mở Google Maps hoạt động ngay cả khi dự án chưa cấu hình khóa Google. [Trang Cơ sở y tế](../../nearby-care.html)
+Trang **Cơ sở y tế** nằm cạnh **Liên hệ** trên menu MedFA. Người dùng có thể tìm quanh vị trí thiết bị hoặc chọn một điểm trên bản đồ. Cấu hình mặc định dùng Leaflet với lớp nền Google Maps, yêu cầu nhãn tiếng Việt (`hl=vi`) và vùng Việt Nam (`gl=VN`) để hiển thị tên Hoàng Sa, Trường Sa. Dữ liệu cơ sở y tế vẫn lấy từ OpenStreetMap (OSM). Hai nút mở Google Maps hoạt động ngay cả khi dự án chưa cấu hình khóa Google. [Trang Cơ sở y tế](../../nearby-care.html)
 
 ## Từ vị trí đến danh sách kết quả
 
@@ -23,9 +23,12 @@ Bản danh mục hiện tại có **2.693 cơ sở**, trích từ dữ liệu OS
 
 Để trống thẻ meta `google-maps-browser-key` để dùng Leaflet. Nếu muốn hiển thị Google Maps và tìm bằng Google Places, bật **Maps JavaScript API** và **Places API (New)** cho project Google Cloud có thanh toán. Điền khóa trình duyệt vào thuộc tính `content` của thẻ meta, giới hạn khóa theo hai API và các tên miền hoặc cổng localhost được dùng. Việc mở liên kết Google Maps từ một thẻ cơ sở độc lập với lựa chọn này. [Cấu hình trong HTML](../../nearby-care.html) · [Hướng dẫn thiết lập của Google](https://developers.google.com/maps/documentation/javascript/get-api-key)
 
+Lớp nền Leaflet hiện thử tải tile trực tiếp qua HTTPS từ `mt0`–`mt3.google.com`, theo cách được đề xuất trong ảnh tham khảo. Đây là endpoint không được Google công bố như một API tích hợp, có thể thay đổi hoặc ngừng phục vụ; khi triển khai chính thức cần chuyển sang API có khóa và tuân thủ yêu cầu sử dụng, ghi nguồn của nhà cung cấp. Chế độ Google Maps có khóa cũng đặt `language=vi&region=VN`, độc lập với ngôn ngữ trình duyệt. Vietbando là phương án thay thế khi có khóa dịch vụ. [Google localization](https://developers.google.com/maps/documentation/javascript/localization) · [Google Maps FAQ](https://developers.google.com/maps/faq) · [Đăng ký Vietbando](https://api.vietbando.com/Home/Help)
+
 ## Kiểm tra sau khi sửa
 
 - **Định vị và chọn điểm.** Thử cả khi cho phép và từ chối quyền vị trí. Chọn một điểm gần Bệnh viện Chợ Rẫy và kiểm tra bán kính 5 km, sau đó mở rộng đến 10 km.
 - **Danh sách và ghim.** Chọn một cơ sở ở cuối danh sách, kiểm tra bản đồ phóng đến đúng ghim, đóng thẻ rồi bấm lại cùng ghim. Thu nhỏ bản đồ để kiểm tra nhãn và cuộn danh sách để kiểm tra tiêu đề đứng yên.
 - **Mạng và dữ liệu thiếu.** Bản đồ nền, tìm qua Overpass và tải chi tiết OSM là các yêu cầu riêng. Nếu thấy bản đồ nhưng danh sách báo lỗi, kiểm tra yêu cầu tải JSON hoặc Overpass trong Network. Nếu chỉ thiếu giờ hoạt động, kiểm tra trường `opening_hours` trên bản ghi OSM của địa điểm.
 - **Giao diện.** Kiểm tra trên màn hình hẹp và đổi Việt–Anh sau khi đã có kết quả. Kiểu hiển thị, chuỗi giao diện và biểu tượng được quản lý riêng. [CSS](../../css/nearby-care.css) · [Bản dịch](../../js/translations.js) · [Biểu tượng](../../assets/icons/care.svg)
+- **Tên quần đảo.** Thu nhỏ và di chuyển đến Hoàng Sa, Trường Sa; kiểm tra nhãn ở nhiều mức zoom và khi trình duyệt dùng tiếng Anh. Nhãn nằm trong ảnh tile của nhà cung cấp, không thể đổi bằng bản dịch giao diện.

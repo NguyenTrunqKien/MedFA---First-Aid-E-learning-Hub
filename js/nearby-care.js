@@ -86,8 +86,10 @@
     document.head.append(css);
     await loadScript(base + 'leaflet.js');
     const map = L.map('care-map').setView(defaultCenter, 12);
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
+    // shortcut: Direct Google tiles are undocumented; use the keyed API below for production.
+    L.tileLayer('https://{s}.google.com/vt/lyrs=m&hl=vi&gl=VN&x={x}&y={y}&z={z}', {
+      subdomains: ['mt0', 'mt1', 'mt2', 'mt3'], maxZoom: 19,
+      attribution: '&copy; <a href="https://www.google.com/maps">Google Maps</a> | <a href="https://www.openstreetmap.org/copyright">OSM facility data</a>'
     }).addTo(map);
     map.on('click', event => choose(event.latlng));
     map.on('move zoomend resize viewreset', scheduleLayout);
@@ -148,7 +150,7 @@
     };
   }
   async function googleMap(key) {
-    await loadScript('https://maps.googleapis.com/maps/api/js?v=weekly&key=' + encodeURIComponent(key));
+    await loadScript('https://maps.googleapis.com/maps/api/js?v=weekly&language=vi&region=VN&key=' + encodeURIComponent(key));
     const [{ Map, InfoWindow }, { AdvancedMarkerElement }, { Place, SearchNearbyRankPreference }] =
       await Promise.all(['maps', 'marker', 'places'].map(lib => google.maps.importLibrary(lib)));
     const map = new Map(el('care-map'), { center: defaultCenter, zoom: 12, mapId: 'DEMO_MAP_ID', streetViewControl: false });
