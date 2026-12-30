@@ -30,7 +30,7 @@
     },
 
     // 3. Danh sách Tổ chức & Nguồn Y khoa Chính thống (E-E-A-T Authority Outbound Links)
-    // Tổng hợp từ tài liệu tham chiếu AHA/ERC và dữ liệu đối chiếu nhóm IE104 UIT
+    // Tổng hợp từ tài liệu tham chiếu AHA/ERC và dữ liệu đối chiếu y khoa chuẩn hóa
     officialAuthorities: [
       {
         shortName: 'AHA',

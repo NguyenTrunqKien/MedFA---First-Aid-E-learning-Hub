@@ -1,8 +1,6 @@
 # MedFA – Medical First Aid E-Learning Hub
 
-MedFA là website học sơ cấp cứu bằng tiếng Việt và tiếng Anh. Người học có thể tra cứu tình huống, ôn tập bằng thẻ ghi nhớ, làm trắc nghiệm, tìm cơ sở y tế gần mình và gửi góp ý cho nhóm qua trang Contact.
-
-Đây là đồ án môn **IE104 – Internet và Công nghệ Web**, Trường Đại học Công nghệ Thông tin, ĐHQG-HCM. Giảng viên hướng dẫn là **ThS. Võ Tấn Khoa**.
+MedFA là website học sơ cấp cứu bằng tiếng Việt và tiếng Anh. Người học có thể tra cứu tình huống, ôn tập bằng thẻ ghi nhớ, làm trắc nghiệm, tìm cơ sở y tế gần mình và gửi góp ý qua trang Contact.
 
 ## Chạy trên máy
 

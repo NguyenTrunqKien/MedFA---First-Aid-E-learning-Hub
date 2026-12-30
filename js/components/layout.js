@@ -269,7 +269,7 @@
           </svg>
         </div>
         <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed" data-i18n-html="footer.mission">
-          MedFA là nền tảng phi lợi nhuận chuyên chuẩn hóa và phổ biến kiến thức sơ cấp cứu ban đầu trong <strong>"4 Phút Vàng"</strong> theo chuẩn y khoa quốc tế AHA & ERC.
+          MedFA là nền tảng phi lợi nhuận chuyên chuẩn hóa và phổ biến kiến thức sơ cấp cứu ban đầu trong <strong>"4 Phút Vàng"</strong>.
         </p>
         <div class="flex flex-wrap items-center gap-2 pt-1">
           <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-secondary-container text-on-secondary-container">
@@ -278,7 +278,7 @@
           </span>
           <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-primary-fixed text-primary">
             <span class="material-symbols-outlined text-[14px]">school</span>
-            <span data-i18n="footer.schoolProject">Đồ án IE104 UIT</span>
+            <span data-i18n="footer.schoolProject">Giáo dục cộng đồng</span>
           </span>
         </div>
       </div>
@@ -355,21 +355,13 @@
       <!-- Cột 4: Dự án & Thông tin liên hệ -->
       <div class="flex flex-col gap-space-sm">
         <span class="font-title-md text-title-md text-on-surface font-bold" data-i18n="footer.projectTitle">Dự án & Liên hệ</span>
-        <p class="font-body-sm text-body-sm text-on-surface-variant" data-i18n-html="footer.courseDesc">
-          Đồ án môn học <strong>IE104 - Internet và Công nghệ Web</strong>. Trường Đại học Công nghệ Thông tin (UIT - ĐHQG-HCM).
+        <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed" data-i18n="footer.courseDesc">
+          Nhóm luôn trân trọng mọi ý kiến đóng góp để hoàn thiện thư viện kiến thức sơ cấp cứu ngày một tốt hơn. Nếu cần liên hệ hoặc hỗ trợ, bạn vui lòng gửi thông tin qua email:
         </p>
         <div class="flex flex-col gap-space-xs mt-1">
           <div class="flex items-center gap-2 text-on-surface-variant">
-            <span class="material-symbols-outlined text-primary text-[18px]">call</span>
-            <a class="font-body-sm text-body-sm text-primary font-bold hover:underline" href="tel:+84919985358">(+84) 919 985 358</a>
-          </div>
-          <div class="flex items-center gap-2 text-on-surface-variant">
             <span class="material-symbols-outlined text-primary text-[18px]">mail</span>
-            <a class="font-body-sm text-body-sm text-on-surface hover:text-primary" href="mailto:24520888@gm.uit.edu.vn">24520888@gm.uit.edu.vn</a>
-          </div>
-          <div class="flex items-center gap-2 text-on-surface-variant">
-            <span class="material-symbols-outlined text-primary text-[18px]">location_on</span>
-            <span class="font-body-sm text-body-sm" data-i18n="footer.address">ĐHQG-HCM, TP. Thủ Đức</span>
+            <a class="font-body-sm text-body-sm text-primary font-medium hover:underline break-all" href="mailto:24520888@gm.uit.edu.vn">24520888@gm.uit.edu.vn</a>
           </div>
         </div>
         <div class="mt-2 pt-2 border-t border-outline-variant/20 flex flex-wrap gap-2 text-xs">
@@ -390,7 +382,7 @@
 
     <!-- Bottom Copyright -->
     <div class="pt-space-lg border-t border-outline-variant/30 flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant">
-      <span class="font-body-sm text-body-sm">© 2026 MedFA - Medical First Aid (IE104 UIT). <span data-i18n="footer.copyright">Dự án giáo dục phi lợi nhuận phục vụ cộng đồng.</span></span>
+      <span class="font-body-sm text-body-sm">© 2026 MedFA - Medical First Aid. <span data-i18n="footer.copyright">Dự án giáo dục phi lợi nhuận phục vụ cộng đồng.</span></span>
       <div class="flex flex-wrap items-center gap-space-md text-body-sm">
         <a class="hover:text-primary transition-colors" href="about.html#standards" data-i18n="footer.disclaimerLink">Miễn trừ trách nhiệm y khoa</a>
       </div>

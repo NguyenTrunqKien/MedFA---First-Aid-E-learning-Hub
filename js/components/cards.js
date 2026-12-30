@@ -106,6 +106,26 @@
     `;
   }
 
+  /** Pure Component: Thẻ Nguyên tắc xây dựng (Principle Card) */
+  function createPrincipleCardHTML(props) {
+    const colorMap = {
+      primary: { text: 'text-primary', bg: 'bg-primary/10' },
+      secondary: { text: 'text-secondary', bg: 'bg-secondary/10' },
+      tertiary: { text: 'text-tertiary', bg: 'bg-tertiary/10' }
+    };
+    const palette = colorMap[props.color] || colorMap.primary;
+
+    return `
+      <article class="bg-surface-container-lowest rounded-2xl p-6 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col items-start border border-outline-variant/20 hover:-translate-y-1">
+        <div class="w-12 h-12 rounded-xl ${palette.bg} flex items-center justify-center ${palette.text} mb-4">
+          <span class="material-symbols-outlined text-[26px]">${escapeHTML(props.icon)}</span>
+        </div>
+        <h3 class="text-lg font-bold text-on-surface mb-2" data-i18n="${escapeHTML(props.titleKey)}">${escapeHTML(props.titleDefault)}</h3>
+        <p class="text-sm text-on-surface-variant leading-relaxed" data-i18n="${escapeHTML(props.descKey)}">${escapeHTML(props.descDefault)}</p>
+      </article>
+    `;
+  }
+
   /** Pure Component: Thẻ Thành viên nhóm (Team Member Card) */
   function createTeamMemberCardHTML(props) {
     const colorMap = {
@@ -243,6 +263,7 @@
     host.registerComponent('priority-card', createPrioritySituationCardHTML);
     host.registerComponent('featured-topic-card', createFeaturedTopicCardHTML);
     host.registerComponent('team-card', createTeamMemberCardHTML);
+    host.registerComponent('principle-card', createPrincipleCardHTML);
     host.registerComponent('standard-card', createStandardCardHTML);
     host.registerComponent('approach-card', createApproachCardHTML);
     host.registerComponent('topic-card', createTopicCardHTML);
@@ -255,6 +276,7 @@
     createPrioritySituationCardHTML,
     createFeaturedTopicCardHTML,
     createTeamMemberCardHTML,
+    createPrincipleCardHTML,
     createStandardCardHTML,
     createApproachCardHTML,
     createTopicCardHTML,
